@@ -1,0 +1,32 @@
+/*!------------------------------------------------------------------
+[MAIN STYLESHEET]
+
+PROJECT:	Project Name
+VERSION:	Versoin Number
+-------------------------------------------------------------------*/
+
+/*------------------------------------------------------------------
+[TABLE OF CONTENTS]
+-------------------------------------------------------------------*/
+
+@import 'variables';
+
+@import 'mixins';
+
+@import 'typography';
+
+@import 'buttons';
+
+@import 'common';
+
+@import 'template/navigation';
+
+@import 'template/hero-area';
+
+@import 'template/homepage';
+
+@import 'template/blog';
+
+@import 'template/about';
+
+@import 'template/portfolio';
